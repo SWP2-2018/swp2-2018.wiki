@@ -1,4 +1,4 @@
-### Stand 29.04.2018
+### Stand 06.05.2018
 
 [Download PDF](pdf/Use_Case_Model_Glossary.pdf 'UseCases')
 

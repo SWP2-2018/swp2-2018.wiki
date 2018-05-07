@@ -1,4 +1,4 @@
-### Stand 28.04.2018
+### Stand 06.05.2018
 
 [Download PDF](pdf/Berichtsheft_Digital_Klassendiagramm.pdf 'Klassendiagramm PDF')
 
