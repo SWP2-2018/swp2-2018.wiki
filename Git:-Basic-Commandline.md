@@ -1,5 +1,3 @@
-Git: Basic Commandline
-===
 
 clone
 ---
@@ -157,6 +155,22 @@ Updating 81d774d..42e55c6
 Fast-forward
  schema.sql | 312 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-------
  1 file changed, 286 insertions(+), 26 deletions(-)
+```
+
+cherry-pick
+---
+```sh
+git cherry-pick [-n] <commithash>
+```
+
+Holt sich den angegebenen Commit in den Branch. Mit `-n` können auch nur die Änderungen eines Commits geholt werden.
+
+```console
+sven212@212TP ~/dev/Cypher_Companion (git)-[frontent-experimentell] % git cherry-pick 04e508b331
+[frontent-experimentell 49aa800] added Readme
+ Date: Tue Apr 24 15:08:14 2018 +0200
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 backend/README.md
 ```
 
 log
